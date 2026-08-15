@@ -3,8 +3,7 @@ import axios from "axios";
 import jsPDF from "jspdf";
 import "./App.css";
 
-const API = "http://127.0.0.1:8000/api";
-
+const API = "https://ai-pharmacy-process-designer.onrender.com/api";
 function App() {
   const [industries, setIndustries] = useState([]);
   const [processes, setProcesses] = useState([]);
